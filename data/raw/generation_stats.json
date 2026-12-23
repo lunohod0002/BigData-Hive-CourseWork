@@ -1,0 +1,14 @@
+{
+  "rows_written": 609,
+  "cities": [
+    "Moscow",
+    "Saint_Petersburg",
+    "Kazan",
+    "Novosibirsk",
+    "Sochi"
+  ],
+  "period": "2025-01-01..2025-01-30",
+  "expected_regular_observations": 600,
+  "intentional_duplicates": 6,
+  "invalid_timestamp_rows": 3
+}
